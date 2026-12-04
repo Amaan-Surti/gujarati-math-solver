@@ -1,0 +1,20 @@
+# datasets (self-collected; too large for the repo)
+dataset*/
+splits/
+splits_v2/
+# dependencies / caches
+node_modules/
+dist/
+__pycache__/
+*.pyc
+# keep only the best checkpoint per model
+models/*/final_model.pt
+# scratch and exam paperwork
+debug_*.py
+debug_*.png
+standardization_preview.png
+code files imp.zip
+context.md
+progress*.md
+project_code_submission.md
+generate_submission.py
